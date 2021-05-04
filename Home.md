@@ -3,7 +3,7 @@
 
 This mod is an open-source project, made to create a method of creating and entirely new minecraft experience, per world you play. If you wish to become a main developer for the mod, want to become a Beta Tester, or even just provide some changes you would make, you can join the Discord Server at: https://discord.gg/w9rzau3d7E
 ## Documentation
-### [https://github.com/Volved/data-driven-minecraft/wiki/Blocks](Blocks)
+### (Blocks)[https://github.com/Volved/data-driven-minecraft/wiki/Blocks]
 This section of the article goes over the basics of creating a Block 'class' for your data-pack.
 Blocks have the freedom that a normal `Block.java` class has, but now available to use over 3 different `.json` files!
 
